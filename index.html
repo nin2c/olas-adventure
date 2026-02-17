@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Olas大冒险</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <h1>Olas大冒险</h1>
+      <p class="hint">空格 / W / ↑ 跳跃。冲到终点分数即可通关。</p>
+
+      <section class="hud">
+        <span id="score">分数: 0</span>
+        <span id="speed">速度: 1.0x</span>
+        <span id="goal">终点: 0 / 1200</span>
+        <button id="restartBtn" type="button">重新开始</button>
+      </section>
+
+      <canvas id="game" width="1000" height="360" aria-label="像素跑酷游戏"></canvas>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
